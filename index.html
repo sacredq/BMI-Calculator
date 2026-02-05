@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>BMI Calculator</title>
+        <link rel = "stylesheet" href = "style.css">
+    </head>
+    <body>
+        <div class = "container">
+            <h1>Body Mass Index (BMI) Calculator</h1>
+            Your Height(cm):
+            <input id = "heightValue" type = "text" placeholder="Enter Your height in cm">
+            Your Weight (kg): 
+            <input id = "weightValue" type = "text" placeholder = "Enter Your weight in kg">
+
+            <button id = "btn">Compute BMI</button>
+            <input id = "result" disabled type = "text" placeholder = "Nan">
+            <div class = "res_text">
+                <p>Weight Condition:</p>
+                <p id = "statusWeight" class = "status">Weight Status</p>
+            </div>
+        </div>
+        <script src = "main.js"></script>
+    </body>
+</html>
